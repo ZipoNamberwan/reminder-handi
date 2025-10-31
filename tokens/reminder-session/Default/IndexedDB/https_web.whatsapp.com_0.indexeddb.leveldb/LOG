@@ -1,0 +1,57 @@
+2025/10/31-21:14:48.039 3a74 Reusing MANIFEST C:\Users\INDRA\Downloads\reminder-handi\tokens\reminder-session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/10/31-21:14:48.039 3a74 Recovering log #459
+2025/10/31-21:14:48.053 3a74 Reusing old log C:\Users\INDRA\Downloads\reminder-handi\tokens\reminder-session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/000459.log 
+2025/10/31-21:14:49.067 3a74 Level-0 table #464: started
+2025/10/31-21:14:49.075 3a74 Level-0 table #464: 367390 bytes OK
+2025/10/31-21:14:49.077 3a74 Delete type=0 #459
+2025/10/31-21:14:49.077 3a74 Manual compaction at level-0 from '\x00\xb9\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\xba\x00\x00\x00' @ 0 : 0; will stop at '\x00\xba\x00\x00\x05' @ 165173 : 1
+2025/10/31-21:14:49.078 3a74 Compacting 1@0 + 1@1 files
+2025/10/31-21:14:49.115 3a74 Generated table #465@0: 63781 keys, 1416063 bytes
+2025/10/31-21:14:49.115 3a74 Compacted 1@0 + 1@1 files => 1416063 bytes
+2025/10/31-21:14:49.116 3a74 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/10/31-21:14:49.117 3a74 Delete type=2 #464
+2025/10/31-21:14:49.117 3a74 Manual compaction at level-0 from '\x00\xba\x00\x00\x05' @ 165173 : 1 .. '\x00\xba\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/10/31-21:14:49.118 3a74 Level-0 table #467: started
+2025/10/31-21:14:49.120 3a74 Level-0 table #467: 249 bytes OK
+2025/10/31-21:14:49.122 3a74 Delete type=2 #461
+2025/10/31-21:14:49.122 3a74 Delete type=0 #463
+2025/10/31-21:14:49.122 3a74 Manual compaction at level-0 from '\x00\xba\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\xbb\x00\x00\x00' @ 0 : 0; will stop at '\x00\xba\x00\x00\x05' @ 165206 : 0
+2025/10/31-21:14:49.122 3a74 Compacting 1@0 + 1@1 files
+2025/10/31-21:14:49.159 3a74 Generated table #468@0: 63779 keys, 1415949 bytes
+2025/10/31-21:14:49.160 3a74 Compacted 1@0 + 1@1 files => 1415949 bytes
+2025/10/31-21:14:49.161 3a74 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/10/31-21:14:49.161 3a74 Delete type=2 #467
+2025/10/31-21:14:49.161 3a74 Manual compaction at level-0 from '\x00\xba\x00\x00\x05' @ 165206 : 0 .. '\x00\xbb\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/10/31-21:14:55.270 1874 Level-0 table #470: started
+2025/10/31-21:14:55.298 1874 Level-0 table #470: 1226383 bytes OK
+2025/10/31-21:14:55.299 1874 Delete type=2 #465
+2025/10/31-21:14:55.299 1874 Delete type=0 #466
+2025/10/31-21:14:55.302 1874 Compacting 1@0 + 1@1 files
+2025/10/31-21:14:55.377 1874 Generated table #471@0: 86472 keys, 2252706 bytes
+2025/10/31-21:14:55.383 1874 Generated table #472@0: 4037 keys, 137625 bytes
+2025/10/31-21:14:55.383 1874 Compacted 1@0 + 1@1 files => 2390331 bytes
+2025/10/31-21:14:55.384 1874 compacted to: files[ 0 2 1 0 0 0 0 ]
+2025/10/31-21:14:55.385 1874 Delete type=2 #470
+2025/10/31-21:14:55.419 1874 Level-0 table #474: started
+2025/10/31-21:14:55.444 1874 Level-0 table #474: 1551966 bytes OK
+2025/10/31-21:14:55.446 1874 Delete type=0 #469
+2025/10/31-21:14:55.524 1874 Compacting 1@0 + 2@1 files
+2025/10/31-21:14:55.605 1874 Generated table #475@0: 91493 keys, 2257139 bytes
+2025/10/31-21:14:55.645 1874 Generated table #476@0: 12115 keys, 1687045 bytes
+2025/10/31-21:14:55.645 1874 Compacted 1@0 + 2@1 files => 3944184 bytes
+2025/10/31-21:14:55.646 1874 compacted to: files[ 0 2 1 0 0 0 0 ]
+2025/10/31-21:14:55.647 1874 Delete type=2 #471
+2025/10/31-21:14:55.647 1874 Delete type=2 #472
+2025/10/31-21:14:55.647 1874 Delete type=2 #474
+2025/10/31-21:14:56.405 4200 Level-0 table #478: started
+2025/10/31-21:14:56.424 4200 Level-0 table #478: 951281 bytes OK
+2025/10/31-21:14:56.425 4200 Delete type=2 #468
+2025/10/31-21:14:56.426 4200 Delete type=0 #473
+2025/10/31-21:14:56.467 4200 Compacting 1@0 + 2@1 files
+2025/10/31-21:14:56.543 4200 Generated table #479@0: 108086 keys, 2276332 bytes
+2025/10/31-21:14:56.571 4200 Generated table #480@0: 15518 keys, 1829496 bytes
+2025/10/31-21:14:56.571 4200 Compacted 1@0 + 2@1 files => 4105828 bytes
+2025/10/31-21:14:56.573 4200 compacted to: files[ 0 2 1 0 0 0 0 ]
+2025/10/31-21:14:56.573 4200 Delete type=2 #475
+2025/10/31-21:14:56.573 4200 Delete type=2 #476
+2025/10/31-21:14:56.573 4200 Delete type=2 #478
